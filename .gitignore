@@ -8,7 +8,6 @@ venv/
 .ipynb_checkpoints/
 
 # Local working notes and course instructions (not part of submission)
-CLAUDE.md
 ZADATAK.md
 ANALIZA.md
 
