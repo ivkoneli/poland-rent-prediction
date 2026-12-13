@@ -1,0 +1,2 @@
+model,MAE,MAE_std,R2,fit_s,težina rf,težina knn,težina ridge
+Stacking: RF + KNN + Ridge (podešeni),453.0,4.0,0.885,33.5,0.93,0.09,0.01

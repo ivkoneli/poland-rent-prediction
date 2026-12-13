@@ -1,0 +1,8 @@
+model,MAE,MAE_std,R2,fit_s
+Random Forest,462.0,5.0,0.881,11.0
+HistGradientBoosting,511.0,2.0,0.863,1.4
+Decision Tree,603.0,17.0,0.774,1.0
+Ridge,633.0,7.0,0.771,0.2
+KNN,643.0,13.0,0.772,0.2
+AdaBoost,737.0,11.0,0.742,5.9
+Dummy (medijana),1366.0,12.0,-0.111,0.2

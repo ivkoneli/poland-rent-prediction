@@ -1,0 +1,7 @@
+,Random Forest,HistGradientBoosting,Decision Tree,Ridge,KNN,AdaBoost
+Random Forest,1.0,0.89,0.71,0.76,0.67,0.72
+HistGradientBoosting,0.89,1.0,0.6,0.84,0.7,0.77
+Decision Tree,0.71,0.6,1.0,0.5,0.45,0.47
+Ridge,0.76,0.84,0.5,1.0,0.68,0.79
+KNN,0.67,0.7,0.45,0.68,1.0,0.61
+AdaBoost,0.72,0.77,0.47,0.79,0.61,1.0

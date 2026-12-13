@@ -32,3 +32,14 @@ jupyter notebook
 ```
 
 Zatim otvoriti notebook iz foldera `notebooks/` i izvršiti sve ćelije redom (Kernel → Restart & Run All).
+
+## Struktura
+
+```
+data/        CSV fajlovi sa Kaggle-a
+notebooks/   poland_rent.ipynb – glavni notebook: sve faze, ceo kod
+             faze_4_5.ipynb – kratak pregled rezultata faza 4–5 (samo čita results/, ništa ne trenira)
+results/     tabele rezultata koje snima glavni notebook
+```
+
+Ceo glavni notebook se izvršava za ~30 minuta na 4-jezgarnom procesoru (najduže traju stacking i podešavanje hiperparametara). Grafička kartica se ne koristi (scikit-learn radi na procesoru). Svi slučajni postupci imaju fiksiran `random_state`, pa se rezultati ponavljaju.

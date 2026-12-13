@@ -1,0 +1,11 @@
+n_neighbors,weights,MAE,MAE_std,fit_s
+10,distance,568.0,10.0,0.2
+5,distance,574.0,9.0,0.2
+20,distance,578.0,11.0,0.2
+30,distance,589.0,10.0,0.2
+50,distance,606.0,10.0,0.2
+5,uniform,643.0,12.0,0.2
+10,uniform,649.0,9.0,0.2
+20,uniform,668.0,9.0,0.2
+30,uniform,682.0,7.0,0.2
+50,uniform,703.0,6.0,0.2
