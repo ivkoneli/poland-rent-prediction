@@ -1,0 +1,11 @@
+varijanta,model,2,3,4,5,9,bez PCA
+B1: okolina,Ridge,642.0,642.0,642.0,636.0,633.0,633
+B1: okolina,KNN,573.0,573.0,572.0,566.0,566.0,568
+B1: okolina,Decision Tree,578.0,579.0,581.0,579.0,586.0,582
+B1: okolina,Random Forest,456.0,455.0,456.0,455.0,456.0,456
+B1: okolina,HistGradientBoosting,476.0,473.0,475.0,469.0,469.0,473
+B2: grupni,Ridge,660.0,660.0,660.0,655.0,653.0,633
+B2: grupni,KNN,570.0,571.0,567.0,563.0,560.0,568
+B2: grupni,Decision Tree,593.0,593.0,595.0,593.0,599.0,582
+B2: grupni,Random Forest,466.0,466.0,466.0,466.0,467.0,456
+B2: grupni,HistGradientBoosting,491.0,488.0,484.0,485.0,480.0,473
